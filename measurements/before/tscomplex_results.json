@@ -1,0 +1,18 @@
+{
+  "ArticlesViewer": {
+    "error": "Command failed: npx ts-complex --directory src/components/ArticlesViewer --tsconfig tsconfig.json\nnpm error could not determine executable to run\nnpm error A complete log of this run can be found in: C:\\Users\\ibtis\\AppData\\Local\\npm-cache\\_logs\\2026-04-12T10_50_55_121Z-debug-0.log\n",
+    "stdout": ""
+  },
+  "ArticleEditor": {
+    "error": "Command failed: npx ts-complex --directory src/components/ArticleEditor --tsconfig tsconfig.json\nnpm error could not determine executable to run\nnpm error A complete log of this run can be found in: C:\\Users\\ibtis\\AppData\\Local\\npm-cache\\_logs\\2026-04-12T10_50_59_422Z-debug-0.log\n",
+    "stdout": ""
+  },
+  "UserAuth": {
+    "error": "Command failed: npx ts-complex --directory src/components/Pages/Login --tsconfig tsconfig.json\nnpm error could not determine executable to run\nnpm error A complete log of this run can be found in: C:\\Users\\ibtis\\AppData\\Local\\npm-cache\\_logs\\2026-04-12T10_51_03_406Z-debug-0.log\n",
+    "stdout": ""
+  },
+  "ProfilePage": {
+    "error": "Command failed: npx ts-complex --directory src/components/Pages/ProfilePage --tsconfig tsconfig.json\nnpm error could not determine executable to run\nnpm error A complete log of this run can be found in: C:\\Users\\ibtis\\AppData\\Local\\npm-cache\\_logs\\2026-04-12T10_51_07_872Z-debug-0.log\n",
+    "stdout": ""
+  }
+}
