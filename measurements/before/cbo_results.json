@@ -1,0 +1,70 @@
+{
+  "ArticlesViewer": {
+    "files": 2,
+    "import_counts": [
+      {
+        "file": "ArticlesViewer.slice.ts",
+        "imports": 4
+      },
+      {
+        "file": "ArticlesViewer.tsx",
+        "imports": 9
+      }
+    ],
+    "CBO_mean": "6.5"
+  },
+  "ArticleEditor": {
+    "files": 3,
+    "import_counts": [
+      {
+        "file": "ArticleEditor.slice.tsx",
+        "imports": 4
+      },
+      {
+        "file": "ArticleEditor.test.tsx",
+        "imports": 4
+      },
+      {
+        "file": "ArticleEditor.tsx",
+        "imports": 7
+      }
+    ],
+    "CBO_mean": "5.0"
+  },
+  "UserAuth": {
+    "files": 3,
+    "import_counts": [
+      {
+        "file": "Login.slice.ts",
+        "imports": 2
+      },
+      {
+        "file": "Login.test.tsx",
+        "imports": 9
+      },
+      {
+        "file": "Login.tsx",
+        "imports": 9
+      }
+    ],
+    "CBO_mean": "6.7"
+  },
+  "ProfilePage": {
+    "files": 3,
+    "import_counts": [
+      {
+        "file": "ProfilePage.slice.ts",
+        "imports": 3
+      },
+      {
+        "file": "ProfilePage.test.tsx",
+        "imports": 7
+      },
+      {
+        "file": "ProfilePage.tsx",
+        "imports": 11
+      }
+    ],
+    "CBO_mean": "7.0"
+  }
+}

@@ -1,0 +1,136 @@
+[
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\ArticleEditor\\ArticleEditor.slice.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\ArticleEditor\\ArticleEditor.test.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\ArticleEditor\\ArticleEditor.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\ArticlesViewer\\ArticlesViewer.slice.ts",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\ArticlesViewer\\ArticlesViewer.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\Login\\Login.slice.ts",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\Login\\Login.test.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\Login\\Login.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\ProfilePage\\ProfilePage.slice.ts",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\ProfilePage\\ProfilePage.test.tsx",
+        "messages": [],
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "usedDeprecatedRules": []
+    },
+    {
+        "filePath": "C:\\Users\\ibtis\\Desktop\\Master-thesis\\DOP\\conduit\\src\\components\\Pages\\ProfilePage\\ProfilePage.tsx",
+        "messages": [
+            {
+                "ruleId": "@typescript-eslint/no-unused-vars",
+                "severity": 2,
+                "message": "'useEffect' is defined but never used.",
+                "line": 1,
+                "column": 10,
+                "nodeType": "Identifier",
+                "messageId": "unusedVar",
+                "endLine": 1,
+                "endColumn": 19
+            },
+            {
+                "ruleId": "@typescript-eslint/no-unused-vars",
+                "severity": 2,
+                "message": "'onLoad' is defined but never used.",
+                "line": 58,
+                "column": 16,
+                "nodeType": "Identifier",
+                "messageId": "unusedVar",
+                "endLine": 58,
+                "endColumn": 22
+            }
+        ],
+        "errorCount": 2,
+        "fatalErrorCount": 0,
+        "warningCount": 0,
+        "fixableErrorCount": 0,
+        "fixableWarningCount": 0,
+        "source": "import { useEffect } from 'react';\r\nimport { useLocation, useParams } from 'react-router-dom';\r\nimport { followUser, getArticles, getProfile, unfollowUser } from '../../../services/conduit';\r\nimport { store } from '../../../state/store';\r\nimport { useStore } from '../../../state/storeHooks';\r\nimport { redirect } from '../../../types/location';\r\nimport { Profile } from '../../../types/profile';\r\nimport { ArticlesViewer } from '../../ArticlesViewer/ArticlesViewer';\r\nimport { changePage, loadArticles, startLoadingArticles } from '../../ArticlesViewer/ArticlesViewer.slice';\r\nimport { UserInfo } from '../../UserInfo/UserInfo';\r\nimport { initializeProfile, loadProfile, startSubmitting } from './ProfilePage.slice';\r\n\r\nexport function ProfilePage() {\r\n  const { username } = useParams<{ username: string }>();\r\n  const favorites = useLocation().pathname.endsWith('favorites');\r\n\r\n  // useEffect(() => {\r\n  //   onLoad(username, favorites);\r\n  // }, [username]);\r\n\r\n  const { profile, submitting } = useStore(({ profile }) => profile);\r\n\r\n  return (\r\n    <div className='profile-page'>\r\n      {profile.match({\r\n        none: () => (\r\n          <div className='article-preview' key={1}>\r\n            Loading profile...\r\n          </div>\r\n        ),\r\n        some: (profile) => (\r\n          <UserInfo\r\n            user={profile}\r\n            disabled={submitting}\r\n            onFollowToggle={onFollowToggle(profile)}\r\n            onEditSettings={() => redirect('settings')}\r\n          />\r\n        ),\r\n      })}\r\n\r\n      <div className='container'>\r\n        <div className='row'>\r\n          <div className='col-xs-12 col-md-10 offset-md-1'>\r\n            <ArticlesViewer\r\n              toggleClassName='articles-toggle'\r\n              tabs={['My Articles', 'Favorited Articles']}\r\n              selectedTab={favorites ? 'Favorited Articles' : 'My Articles'}\r\n              onTabChange={onTabChange(username)}\r\n              onPageChange={onPageChange(username, favorites)}\r\n            />\r\n          </div>\r\n        </div>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n\r\nasync function onLoad(username: string, favorites: boolean) {\r\n  store.dispatch(initializeProfile());\r\n  store.dispatch(startLoadingArticles());\r\n\r\n  try {\r\n    const profile = await getProfile(username);\r\n    store.dispatch(loadProfile(profile));\r\n\r\n    const articles = await getArticlesByType(username, favorites);\r\n    store.dispatch(loadArticles(articles));\r\n  } catch {\r\n    location.href = '#/';\r\n  }\r\n}\r\n\r\nasync function getArticlesByType(username: string, favorites: boolean) {\r\n  const { currentPage } = store.getState().articleViewer;\r\n  return await getArticles({ [favorites ? 'favorited' : 'author']: username, offset: (currentPage - 1) * 10 });\r\n}\r\n\r\nfunction onFollowToggle(profile: Profile): () => void {\r\n  return async () => {\r\n    const { user } = store.getState().app;\r\n    if (user.isNone()) {\r\n      redirect('register');\r\n      return;\r\n    }\r\n\r\n    store.dispatch(startSubmitting());\r\n\r\n    const newProfile = await (profile.following ? unfollowUser : followUser)(profile.username);\r\n    store.dispatch(loadProfile(newProfile));\r\n  };\r\n}\r\n\r\nfunction onTabChange(username: string): (page: string) => void {\r\n  return async (page) => {\r\n    const favorited = page === 'Favorited Articles';\r\n    location.hash = `#/profile/${username}${!favorited ? '' : '/favorites'}`;\r\n    store.dispatch(startLoadingArticles());\r\n    store.dispatch(loadArticles(await getArticlesByType(username, favorited)));\r\n  };\r\n}\r\n\r\nfunction onPageChange(username: string, favorited: boolean): (index: number) => void {\r\n  return async (index) => {\r\n    store.dispatch(changePage(index));\r\n    store.dispatch(loadArticles(await getArticlesByType(username, favorited)));\r\n  };\r\n}\r\n",
+        "usedDeprecatedRules": []
+    }
+]

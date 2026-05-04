@@ -1,0 +1,82 @@
+{
+  "ArticlesViewer": {
+    "files": 3,
+    "import_counts": [
+      {
+        "file": "articlesUtils.ts",
+        "imports": 4
+      },
+      {
+        "file": "ArticlesViewer.slice.ts",
+        "imports": 4
+      },
+      {
+        "file": "ArticlesViewer.tsx",
+        "imports": 7
+      }
+    ],
+    "CBO_mean": "5.0"
+  },
+  "ArticleEditor": {
+    "files": 4,
+    "import_counts": [
+      {
+        "file": "ArticleEditor.slice.tsx",
+        "imports": 4
+      },
+      {
+        "file": "ArticleEditor.test.tsx",
+        "imports": 4
+      },
+      {
+        "file": "ArticleEditor.tsx",
+        "imports": 7
+      },
+      {
+        "file": "articleEditorUtils.ts",
+        "imports": 1
+      }
+    ],
+    "CBO_mean": "4.0"
+  },
+  "UserAuth": {
+    "files": 3,
+    "import_counts": [
+      {
+        "file": "Login.slice.ts",
+        "imports": 2
+      },
+      {
+        "file": "Login.test.tsx",
+        "imports": 9
+      },
+      {
+        "file": "Login.tsx",
+        "imports": 9
+      }
+    ],
+    "CBO_mean": "6.7"
+  },
+  "ProfilePage": {
+    "files": 4,
+    "import_counts": [
+      {
+        "file": "profileDecoder.ts",
+        "imports": 1
+      },
+      {
+        "file": "ProfilePage.slice.ts",
+        "imports": 3
+      },
+      {
+        "file": "ProfilePage.test.tsx",
+        "imports": 7
+      },
+      {
+        "file": "ProfilePage.tsx",
+        "imports": 12
+      }
+    ],
+    "CBO_mean": "5.8"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ArticlesViewer": {
+    "CC_mean": "2.2",
+    "CC_values": [
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "files_checked": 3
+  },
+  "ArticleEditor": {
+    "CC_mean": "3.0",
+    "CC_values": [
+      3,
+      2,
+      4
+    ],
+    "files_checked": 4
+  },
+  "UserAuth": {
+    "CC_mean": "2.0",
+    "CC_values": [
+      2
+    ],
+    "files_checked": 3
+  },
+  "ProfilePage": {
+    "CC_mean": "2.2",
+    "CC_values": [
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "files_checked": 4
+  }
+}

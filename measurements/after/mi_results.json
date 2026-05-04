@@ -1,0 +1,138 @@
+{
+  "ArticlesViewer": {
+    "files": [
+      {
+        "file": "articlesUtils.ts",
+        "totalLines": 54,
+        "codeLines": 24,
+        "commentLines": 26,
+        "cc": 1,
+        "mi": 89.2
+      },
+      {
+        "file": "ArticlesViewer.slice.ts",
+        "totalLines": 52,
+        "codeLines": 45,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 70.9
+      },
+      {
+        "file": "ArticlesViewer.tsx",
+        "totalLines": 123,
+        "codeLines": 103,
+        "commentLines": 13,
+        "cc": 1,
+        "mi": 60
+      }
+    ],
+    "MI_mean": 73.4,
+    "CC_mean": 1
+  },
+  "ArticleEditor": {
+    "files": [
+      {
+        "file": "ArticleEditor.slice.tsx",
+        "totalLines": 94,
+        "codeLines": 67,
+        "commentLines": 15,
+        "cc": 1,
+        "mi": 60.7
+      },
+      {
+        "file": "ArticleEditor.test.tsx",
+        "totalLines": 63,
+        "codeLines": 50,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 75.6
+      },
+      {
+        "file": "ArticleEditor.tsx",
+        "totalLines": 61,
+        "codeLines": 55,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 73.6
+      },
+      {
+        "file": "articleEditorUtils.ts",
+        "totalLines": 69,
+        "codeLines": 31,
+        "commentLines": 33,
+        "cc": 1,
+        "mi": 83.3
+      }
+    ],
+    "MI_mean": 73.3,
+    "CC_mean": 1
+  },
+  "UserAuth": {
+    "files": [
+      {
+        "file": "Login.slice.ts",
+        "totalLines": 73,
+        "codeLines": 42,
+        "commentLines": 22,
+        "cc": 1,
+        "mi": 69.1
+      },
+      {
+        "file": "Login.test.tsx",
+        "totalLines": 127,
+        "codeLines": 104,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 65.3
+      },
+      {
+        "file": "Login.tsx",
+        "totalLines": 64,
+        "codeLines": 55,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 72.8
+      }
+    ],
+    "MI_mean": 69.1,
+    "CC_mean": 1
+  },
+  "ProfilePage": {
+    "files": [
+      {
+        "file": "profileDecoder.ts",
+        "totalLines": 51,
+        "codeLines": 17,
+        "commentLines": 31,
+        "cc": 2,
+        "mi": 85.2
+      },
+      {
+        "file": "ProfilePage.slice.ts",
+        "totalLines": 31,
+        "codeLines": 25,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 84.7
+      },
+      {
+        "file": "ProfilePage.test.tsx",
+        "totalLines": 336,
+        "codeLines": 283,
+        "commentLines": 0,
+        "cc": 1,
+        "mi": 48.7
+      },
+      {
+        "file": "ProfilePage.tsx",
+        "totalLines": 130,
+        "codeLines": 99,
+        "commentLines": 18,
+        "cc": 1,
+        "mi": 65
+      }
+    ],
+    "MI_mean": 70.9,
+    "CC_mean": 1.3
+  }
+}
